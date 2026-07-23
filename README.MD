@@ -15,3 +15,10 @@ git checkout <existing branch name> -> to switch between existing branches
 git branch -> displays existing branches and shows the branch your currently on 
 
 
+
+
+
+git remote add origin <git url>
+
+git pull origin <branch name>
+
